@@ -1,0 +1,140 @@
+/* MyOrders.css */
+
+.myorders-container {
+  max-width: 900px;
+  margin: 40px auto;
+  font-family: 'Arial', sans-serif;
+  color: #4b3621;
+}
+
+h2 {
+  color: #6f4e37;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.orders-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #fff8f0;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+th, td {
+  padding: 12px 15px;
+  text-align: left;
+}
+
+th {
+  background-color: rgb(78, 29, 0);
+  color: #fff;
+  font-weight: 600;
+}
+
+td {
+  border-bottom: 1px solid #e0d5c4;
+}
+
+tr:last-child td {
+  border-bottom: none;
+}
+
+tr:hover {
+  background-color: #f0e5db;
+  transition: background-color 0.3s ease;
+}
+
+.details-btn {
+  padding: 6px 12px;
+  background-color: #6f4e37;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.details-btn:hover {
+  background-color: #8b5e3c;
+}
+
+/* Modal */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(75, 54, 33, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modal-content {
+  background: #fff8f0;
+  padding: 20px;
+  border-radius: 8px;
+  width: 90%;
+  max-width: 500px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+}
+
+.modal-content h3 {
+  color: #6f4e37;
+  margin-bottom: 15px;
+}
+
+.modal-content ul {
+  list-style: none;
+  padding-left: 0;
+  margin-bottom: 15px;
+}
+
+.modal-content li {
+  padding: 5px 0;
+  border-bottom: 1px solid #e0d5c4;
+}
+
+.close-btn {
+  padding: 8px 16px;
+  background-color: #6f4e37;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.close-btn:hover {
+  background-color: #8b5e3c;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .orders-table, thead, tbody, th, td, tr {
+    display: block;
+  }
+
+  th {
+    display: none;
+  }
+
+  td {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+    border-bottom: 1px solid #e0d5c4;
+  }
+
+  td::before {
+    content: attr(data-label);
+    font-weight: bold;
+    color: #6f4e37;
+  }
+
+  tr:last-child td {
+    border-bottom: none;
+  }
+}

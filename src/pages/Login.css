@@ -1,0 +1,63 @@
+.login-container {
+  max-width: 350px;
+  margin: 60px auto;
+  padding: 25px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  background: #ffffff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+  text-align: center;
+}
+
+.login-container h2 {
+  margin-bottom: 15px;
+  font-size: 22px;
+  color: #333;
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+/* Make inputs and button same size */
+.login-form input,
+.login-form button {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* Inputs */
+.login-form input {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 15px;
+  outline: none;
+  transition: border 0.2s, background 0.2s;
+}
+
+/* Input focus */
+.login-form input:focus {
+  border-color: #8b5e3c;
+  background-color: #f5f9ff;
+}
+
+/* Button */
+.login-form button {
+  padding: 12px;
+  background-color: #8b5e3c;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 500;
+  transition: background 0.2s;
+}
+
+/* Hover */
+.login-form button:hover {
+  background-color: #8b5a34;
+}

@@ -1,0 +1,123 @@
+.product-details-container {
+  display: flex;
+  gap: 40px;
+  padding: 30px;
+  flex-wrap: wrap;
+  font-family: 'Montserrat', sans-serif;
+  background: #ffffff; /* light warm background */
+}
+
+.product-images {
+  flex: 1;
+  min-width: 300px;
+}
+
+.main-image {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  border-radius: 12px;
+  border: 1px solid #e0d6cd;
+  margin-bottom: 15px;
+}
+
+.thumbnail-list {
+  display: flex;
+  gap: 10px;
+}
+
+.thumbnail-list img {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 8px;
+  cursor: pointer;
+  border: 2px solid transparent;
+  transition: 0.2s;
+}
+
+.thumbnail-list img:hover {
+  border-color: #a67853; /* warm brown hover */
+}
+
+.selected-thumbnail {
+  border-color: #8b5e3c !important; /* darker brown */
+}
+
+.product-info {
+  flex: 1;
+  min-width: 250px;
+}
+
+.product-info h2 {
+  margin: 0 0 10px;
+  color: #5a3e2b;
+}
+
+.product-info .description {
+  margin-bottom: 15px;
+  color: #6e4f3a;
+}
+
+.product-info .price {
+  font-size: 1.3rem;
+  font-weight: bold;
+  color: #a67853; /* warm brown accent */
+  margin-bottom: 20px;
+}
+
+.option-group h4 {
+  margin-bottom: 6px;
+  color: #5a3e2b;
+}
+
+.color-buttons button,
+.size-buttons button {
+  padding: 6px 12px;
+  margin-right: 8px;
+  margin-bottom: 8px;
+  border: 1px solid #d2bca1;
+  border-radius: 8px;
+  background: #f7f2ed;
+  cursor: pointer;
+  color: #5a3e2b;
+  transition: 0.2s;
+}
+
+.color-buttons button.selected,
+.size-buttons button.selected {
+  border-color: #8b5e3c;
+  background: #f1e3d8;
+  color: #5a3e2b;
+}
+
+.color-buttons button:not(.selected):hover,
+.size-buttons button:not(.selected):hover {
+  border-color: #a67853;
+  background: #e9dac8;
+  color: #5a3e2b;
+}
+
+input[type="number"] {
+  width: 70px;
+  padding: 6px;
+  border-radius: 6px;
+  border: 1px solid #d2bca1;
+  background: #f7f2ed;
+  color: #5a3e2b;
+}
+
+.add-to-cart {
+  padding: 10px 18px;
+  background-color: #a67853; /* warm brown button */
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 20px;
+  transition: 0.2s;
+}
+
+.add-to-cart:hover {
+  background-color: #8b5e3c; /* darker brown on hover */
+}

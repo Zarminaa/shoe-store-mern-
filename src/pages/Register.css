@@ -1,0 +1,62 @@
+.register-container {
+  max-width: 350px;
+  margin: 60px auto;
+  padding: 25px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  background: #ffffff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+  text-align: center;
+}
+
+.register-container h2 {
+  margin-bottom: 15px;
+  font-size: 22px;
+  color: #333;
+}
+
+.register-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+/* Same size for all elements */
+.register-form input,
+.register-form button {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* Input styling */
+.register-form input {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 15px;
+  outline: none;
+  transition: border 0.2s, background 0.2s;
+}
+
+/* Focus */
+.register-form input:focus {
+  border-color: #8b5e3c;
+  background-color: #f5f9ff;
+}
+
+/* Button styling */
+.register-form button {
+  padding: 12px;
+  background-color: #8b5e3c;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 500;
+  transition: background 0.2s;
+}
+
+.register-form button:hover {
+  background-color: #8d5c36;
+}
